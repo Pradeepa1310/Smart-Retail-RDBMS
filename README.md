@@ -1,1 +1,1 @@
-# Small-Retail-RDBMS
+# Smart-Retail-RDBMS
